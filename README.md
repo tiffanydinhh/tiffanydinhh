@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 - 💬 Computer Science Student @ Cal Poly Pomona with a passion for web development, UI/UX, human-computer interaction, and graphic design.
-- 🌱 I have developed my skills by applying my knowledge to personal projects where I focus on building user-focused websites while strengthening my coding, technical, and problem-solving skills.
+- 🌱 I have developed my skills by applying my knowledge to personal and course projects where I focus on building user-focused websites while strengthening my coding, technical, and problem-solving skills.
 - 🔭 I am currently working on a semester long project for sheCodes @ CPP
 - 📫 How to reach me: tiffanydinhh@gmail.com
 
